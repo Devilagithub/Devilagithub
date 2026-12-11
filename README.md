@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Junaid Khan
 
-<!--
-**Devilagithub/Devilagithub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Full-Stack Developer
 
-Here are some ideas to get you started:
+I'm a 2nd-year IT student at Aptech Gulshan-e-Maymar, Karachi, Pakistan, learning to build web applications and growing as a full-stack developer.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+
+- HTML, CSS, JavaScript
+- PHP, Laravel, MySQL
+- Bootstrap
+
+I'm at a basic / learning level and improving through hands-on projects.
+
+## Live Projects
+
+- **MegaBazaar** — https://megabazaar.infinityfree.me
+- **RoyalBite** — https://royalbite.infinityfree.me
+
+## Other Projects
+
+- Tyre Point
+- Ozone Services
+- AI Character Video Studio
+- Online Donation Website
+
+## Experience
+
+- Web Developer at AetherSoft Innovations
+- Manager at Sabz Studios
+- Creator / Channel Manager — MindBlown Facts
+
+## Connect
+
+- LinkedIn: https://www.linkedin.com/in/junaid-khan-karachi
