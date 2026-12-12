@@ -2,7 +2,7 @@
 
 ### Aspiring Full-Stack Developer
 
-I'm a 2nd-year IT student at Aptech Gulshan-e-Maymar, Karachi, Pakistan, learning to build web applications and growing as a full-stack developer.
+I'm a 3nd-year IT student at Aptech Gulshan-e-Maymar, Karachi, Pakistan, learning to build web applications and growing as a full-stack developer.
 
 ## Skills
 
